@@ -4,6 +4,7 @@ import "./globals.css";
 import NextTopLoader from "nextjs-toploader";
 import { AppLayout } from "@/app/components/layout/AppLayout";
 import { SiteJsonLd } from "@/app/components/seo/SiteJsonLd";
+import { BrowserErrorReporter } from "@/components/monitoring/browser-error-reporter";
 
 const SITE = "https://www.wonderkutor.com";
 
@@ -118,6 +119,7 @@ export default function RootLayout({
         />
         <SiteJsonLd />
         <AppLayout>{children}</AppLayout>
+        <BrowserErrorReporter />
       </body>
     </html>
   );
