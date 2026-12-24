@@ -6,50 +6,50 @@ import Image from "next/image";
 import { Lightbox } from "@/app/components/ui/Lightbox";
 
 const texasImages = [
-    { src: "/src-images/texas/photo_1_2026-03-02_10-51-18.jpg", alt: "SRC in Texas - Delegation Visit" },
-    { src: "/src-images/texas/photo_2_2026-03-02_10-51-18.jpg", alt: "SRC in Texas - Group Photo" },
-    { src: "/src-images/texas/photo_3_2026-03-02_10-51-18.jpg", alt: "SRC in Texas - Academic Exchange" },
-    { src: "/src-images/texas/photo_4_2026-03-02_10-51-18.jpg", alt: "SRC in Texas - Campus Tour" },
-    { src: "/src-images/texas/photo_5_2026-03-02_10-51-18.jpg", alt: "SRC in Texas - Legal Discussion" },
-    { src: "/src-images/texas/photo_6_2026-03-02_10-51-18.jpg", alt: "SRC in Texas - Presentation" },
-    { src: "/src-images/texas/photo_7_2026-03-02_10-51-18.jpg", alt: "SRC in Texas - Institutional Honor" }
+    { src: "/src-images/texas/photo_1_2026-03-02_10-51-18.jpg", alt: "SRC in Texas: Delegation Visit" },
+    { src: "/src-images/texas/photo_2_2026-03-02_10-51-18.jpg", alt: "SRC in Texas: Group Photo" },
+    { src: "/src-images/texas/photo_3_2026-03-02_10-51-18.jpg", alt: "SRC in Texas: Academic Exchange" },
+    { src: "/src-images/texas/photo_4_2026-03-02_10-51-18.jpg", alt: "SRC in Texas: Campus Tour" },
+    { src: "/src-images/texas/photo_5_2026-03-02_10-51-18.jpg", alt: "SRC in Texas: Legal Discussion" },
+    { src: "/src-images/texas/photo_6_2026-03-02_10-51-18.jpg", alt: "SRC in Texas: Presentation" },
+    { src: "/src-images/texas/photo_7_2026-03-02_10-51-18.jpg", alt: "SRC in Texas: Institutional Honor" }
 ];
 
 const victoryImages = [
-    { src: "/src-images/election-victory/photo_1_2026-03-02_10-55-03.jpg", alt: "Electoral Victory - Celebration" },
-    { src: "/src-images/election-victory/photo_2_2026-03-02_10-55-03.jpg", alt: "Electoral Victory - Campaign Moment" }
+    { src: "/src-images/election-victory/photo_1_2026-03-02_10-55-03.jpg", alt: "Electoral Victory: Celebration" },
+    { src: "/src-images/election-victory/photo_2_2026-03-02_10-55-03.jpg", alt: "Electoral Victory: Campaign Moment" }
 ];
 
 const swearingInImages = [
-    { src: "/src-images/swearing-in/image.png", alt: "Swearing-in Ceremony - Ghana School of Law" }
+    { src: "/src-images/swearing-in/image.png", alt: "Swearing-in Ceremony: Ghana School of Law" }
 ];
 
 const lectureImages = [
-    { src: "/src-images/public-lecture/photo_1_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Minister of Lands and Natural Resources" },
-    { src: "/src-images/public-lecture/photo_2_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Presentation" },
-    { src: "/src-images/public-lecture/photo_3_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Audience" },
-    { src: "/src-images/public-lecture/photo_4_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Q&A Session" },
-    { src: "/src-images/public-lecture/photo_5_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Institutional Exchange" },
-    { src: "/src-images/public-lecture/photo_6_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Group Photo" },
-    { src: "/src-images/public-lecture/photo_7_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Dignitaries" },
-    { src: "/src-images/public-lecture/photo_8_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Event Highlight" },
-    { src: "/src-images/public-lecture/photo_9_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Keynote Message" },
-    { src: "/src-images/public-lecture/photo_10_2026-03-02_11-00-53.jpg", alt: "Public Lecture - Closing Ceremony" }
+    { src: "/src-images/public-lecture/photo_1_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Minister of Lands and Natural Resources" },
+    { src: "/src-images/public-lecture/photo_2_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Presentation" },
+    { src: "/src-images/public-lecture/photo_3_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Audience" },
+    { src: "/src-images/public-lecture/photo_4_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Q&A Session" },
+    { src: "/src-images/public-lecture/photo_5_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Institutional Exchange" },
+    { src: "/src-images/public-lecture/photo_6_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Group Photo" },
+    { src: "/src-images/public-lecture/photo_7_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Dignitaries" },
+    { src: "/src-images/public-lecture/photo_8_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Event Highlight" },
+    { src: "/src-images/public-lecture/photo_9_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Keynote Message" },
+    { src: "/src-images/public-lecture/photo_10_2026-03-02_11-00-53.jpg", alt: "Public Lecture: Closing Ceremony" }
 ];
 
 const srcSquareImages = [
-    { src: "/src-images/src-square-comm/photo_1_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning - Official Ribbon Cutting" },
-    { src: "/src-images/src-square-comm/photo_2_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning - Renovated Office" },
-    { src: "/src-images/src-square-comm/photo_3_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning - Delegation" },
-    { src: "/src-images/src-square-comm/photo_4_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning - Presidential Address" },
-    { src: "/src-images/src-square-comm/photo_5_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning - Institutional Honor" },
-    { src: "/src-images/src-square-comm/photo_6_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning - Group Photo" }
+    { src: "/src-images/src-square-comm/photo_1_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning: Official Ribbon Cutting" },
+    { src: "/src-images/src-square-comm/photo_2_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning: Renovated Office" },
+    { src: "/src-images/src-square-comm/photo_3_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning: Delegation" },
+    { src: "/src-images/src-square-comm/photo_4_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning: Presidential Address" },
+    { src: "/src-images/src-square-comm/photo_5_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning: Institutional Honor" },
+    { src: "/src-images/src-square-comm/photo_6_2026-03-02_11-10-21.jpg", alt: "SRC Square Commissioning: Group Photo" }
 ];
 
 const chiefImamImages = [
-    { src: "/src-images/src-chief-imam/photo_1_2026-03-02_11-51-55.jpg", alt: "SRC Visit to Chief Imam - Presentation" },
-    { src: "/src-images/src-chief-imam/photo_2_2026-03-02_11-51-55.jpg", alt: "SRC Visit to Chief Imam - Group Photo" },
-    { src: "/src-images/src-chief-imam/photo_3_2026-03-02_11-51-55.jpg", alt: "SRC Visit to Chief Imam - Interaction" }
+    { src: "/src-images/src-chief-imam/photo_1_2026-03-02_11-51-55.jpg", alt: "SRC Visit to Chief Imam: Presentation" },
+    { src: "/src-images/src-chief-imam/photo_2_2026-03-02_11-51-55.jpg", alt: "SRC Visit to Chief Imam: Group Photo" },
+    { src: "/src-images/src-chief-imam/photo_3_2026-03-02_11-51-55.jpg", alt: "SRC Visit to Chief Imam: Interaction" }
 ];
 
 const allPresidencyImages = [...victoryImages, ...swearingInImages, ...texasImages, ...lectureImages, ...srcSquareImages, ...chiefImamImages];
@@ -108,7 +108,7 @@ export default function SRCPresidencyPage() {
                                 <div className="h-1.5 w-24 bg-emerald-600"></div>
                             </div>
                             <p className="text-slate-600 leading-relaxed text-lg max-w-2xl">
-                                Mr. Kutor won on all campuses of the Ghana School of Law ensuring a one-touch victory, reflecting a broad mandate and student trust.
+                                Mr. Kutor won on all campuses of the Ghana School of Law and took a one-touch victory.
                             </p>
                         </div>
                         <div className="flex items-center gap-2 text-emerald-700 font-medium bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100">
@@ -176,7 +176,7 @@ export default function SRCPresidencyPage() {
                             </div>
                         </div>
                         <p className="text-slate-600 leading-relaxed text-lg">
-                            Mr. Kutor together with other executives elect were sworn in on 2nd September, 2021 at the main campus, Makola. This marked the official commencement of his leadership as SRC President.
+                            Mr. Kutor together with other executives elect were sworn in on 2nd September, 2021 at the main campus, Makola, and he took office as SRC President.
                         </p>
                     </div>
                 </div>
@@ -192,7 +192,7 @@ export default function SRCPresidencyPage() {
                                 <div className="h-1.5 w-24 bg-emerald-600"></div>
                             </div>
                             <p className="text-slate-600 leading-relaxed text-lg max-w-2xl">
-                                Mr. Kutor led the student delegation of the GSL to visit Texas Law School, fostering international academic collaboration and institutional exchange.
+                                Mr. Kutor led the student delegation of the GSL on a visit to Texas Law School.
                             </p>
                         </div>
                         <div className="flex items-center gap-2 text-emerald-700 font-medium bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100">
@@ -238,7 +238,7 @@ export default function SRCPresidencyPage() {
                                 <div className="h-1.5 w-24 bg-emerald-600"></div>
                             </div>
                             <p className="text-slate-600 leading-relaxed text-lg max-w-2xl">
-                                The Kumasi Campus of the GSL hosted the Minister of Lands and Natural Resources, Hon. Samuel A. Jinapor, MP for a Public Lecture on Mining in Ghana, fostering dialogue on national development.
+                                The Kumasi Campus of the GSL hosted the Minister of Lands and Natural Resources, Hon. Samuel A. Jinapor, MP, for a Public Lecture on Mining in Ghana.
                             </p>
                         </div>
                         <div className="flex items-center gap-2 text-emerald-700 font-medium bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100">
@@ -283,7 +283,7 @@ export default function SRCPresidencyPage() {
                                 <div className="h-1.5 w-24 bg-emerald-600"></div>
                             </div>
                             <p className="text-slate-600 leading-relaxed text-lg max-w-2xl">
-                                Mr. Kutor commissioned the renovated SRC Square, delivering modern and state-of-the-art office facilities for the student body.
+                                Mr. Kutor commissioned the renovated SRC Square, which gave the student body modern offices.
                             </p>
                         </div>
                         <div className="flex items-center gap-2 text-emerald-700 font-medium bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100">
@@ -326,7 +326,7 @@ export default function SRCPresidencyPage() {
                                     <div className="h-1.5 w-24 bg-emerald-600"></div>
                                 </div>
                                 <p className="text-slate-600 leading-relaxed text-lg max-w-2xl">
-                                    The SRC leadership paid a courtesy call on the National Chief Imam, Sheikh Osman Nuhu Sharubutu, to seek his blessings and foster interfaith harmony.
+                                    The SRC leadership paid a courtesy call on the National Chief Imam, Sheikh Osman Nuhu Sharubutu, to seek his blessings and promote interfaith harmony.
                                 </p>
                             </div>
                             <div className="flex items-center gap-2 text-emerald-700 font-medium bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100">

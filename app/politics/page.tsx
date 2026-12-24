@@ -108,7 +108,7 @@ export default function PoliticsPage() {
                             <div key={idx} className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-md group border border-slate-100">
                                 <Image
                                     src={`/politics/press/${img}`}
-                                    alt={`Press Briefing 2026 - Image ${idx + 1}`}
+                                    alt={`Press Briefing 2026, image ${idx + 1}`}
                                     fill
                                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                                     sizes="(max-width: 768px) 100vw, 33vw"
@@ -137,7 +137,7 @@ export default function PoliticsPage() {
                             <div key={idx} className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-md group border border-slate-100">
                                 <Image
                                     src={`/politics/nec-meeting/${img}`}
-                                    alt={`NEC Meeting 2026 - Image ${idx + 1}`}
+                                    alt={`NEC Meeting 2026, image ${idx + 1}`}
                                     fill
                                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                                     sizes="(max-width: 768px) 100vw, 50vw"

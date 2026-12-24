@@ -4,7 +4,7 @@ export default function YEAPage() {
     const captionedImages = [
         {
             src: "/yea/keta/photo_2026-02-13_14-40-51.jpg",
-            caption: "Mr. Kutor, the District Director of YEA-Keta handing over selected Community Police Assistants (CPA's) to the Ghana Police Service- Keta in 2016.",
+            caption: "Mr. Kutor, the District Director of YEA-Keta handing over selected Community Police Assistants (CPA's) to the Ghana Police Service, Keta, in 2016.",
             alt: "Mr. Kutor handing over CPAs to Ghana Police Service"
         },
         {
@@ -14,7 +14,7 @@ export default function YEAPage() {
                 "/yea/ceo/photo_3_2026-02-13_14-41-05.jpg",
                 "/yea/ceo/photo_4_2026-02-13_14-41-05.jpg"
             ],
-            caption: "Chief Executive of YEA having interactions with Staff of the Agency at the Headoffice.",
+            caption: "Chief Executive of YEA having interactions with staff of the Agency at the head office.",
             alt: "Chief Executive of YEA interacting with staff"
         },
         {
@@ -64,7 +64,7 @@ export default function YEAPage() {
                         </h1>
                         <div className="h-1.5 w-24 bg-red-600 mb-6 mx-auto md:mx-0"></div>
                         <p className="text-emerald-100 text-lg md:text-xl max-w-2xl leading-relaxed">
-                            Leading strategic workforce development and institutional transformation.
+                            Director of Human Resource, Youth Employment Agency.
                         </p>
                     </div>
                 </div>
@@ -74,10 +74,10 @@ export default function YEAPage() {
             <section className="px-6 sm:px-12 max-w-5xl mx-auto">
                 <div className="max-w-3xl prose prose-lg prose-emerald text-slate-600">
                     <p className="leading-relaxed mb-6">
-                        Mr. Kutor is a lawyer and management consultant whose dynamic career spans law, public administraion, academia, and youth employment policy. He currently Serves as the Director of Human Resource at the Youth Employment Agency (YEA) of Ghana, where he leads strategic workforce development and institutional transformation efforts.
+                        Mr. Kutor is a lawyer and management consultant who has worked in law, public administration, academia and youth employment policy. He is the Director of Human Resource at the Youth Employment Agency (YEA) of Ghana, where he leads work on staff development and institutional reform.
                     </p>
                     <p className="leading-relaxed">
-                        He previously held the position of Deputy Director of Legal at YEA, having joined the Agency in 2016 as a Municipal Director stationed as the Keta Municipal Assembly.
+                        He previously held the position of Deputy Director of Legal at YEA, having joined the Agency in 2016 as a Municipal Director stationed at the Keta Municipal Assembly.
                     </p>
                 </div>
             </section>
@@ -92,7 +92,7 @@ export default function YEAPage() {
                                     <div key={imgIdx} className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-lg border border-slate-100 group">
                                         <Image
                                             src={imgSrc}
-                                            alt={`${item.alt} - Image ${imgIdx + 1}`}
+                                            alt={`${item.alt}, image ${imgIdx + 1}`}
                                             fill
                                             className="object-cover group-hover:scale-105 transition-transform duration-500"
                                             sizes="(max-width: 768px) 100vw, 50vw"

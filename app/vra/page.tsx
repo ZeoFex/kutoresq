@@ -65,7 +65,7 @@ export default function VRAPage() {
                         </h1>
                         <div className="h-1.5 w-24 bg-red-600 mb-6 mx-auto md:mx-0"></div>
                         <p className="text-emerald-100 text-lg md:text-xl max-w-2xl leading-relaxed">
-                            Leading with vision and integrity at the Volta River Authority.
+                            Board member, Volta River Authority.
                         </p>
                     </div>
                 </div>
@@ -80,7 +80,7 @@ export default function VRAPage() {
                         Republic of Ghana in consultation with the Council of State.
                     </p>
                     <p className="leading-relaxed mb-6">
-                        The Board was inaugarated by the Honourable Minister of Energy and
+                        The Board was inaugurated by the Honourable Minister of Energy and
                         Green Transition, Hon. Dr. John Abdulai Jinapor on 23rd June, 2025.
                     </p>
                     <p className="leading-relaxed">
