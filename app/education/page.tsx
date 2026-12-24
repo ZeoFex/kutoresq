@@ -6,22 +6,22 @@ import Image from "next/image";
 import { Lightbox } from "@/app/components/ui/Lightbox";
 
 const ghanaLawImages = [
-    { src: "/education/ghana-school-of-law/photo_1_2026-02-26_09-13-27.jpg", alt: "Ghana School of Law - Graduation Moment" },
-    { src: "/education/ghana-school-of-law/photo_2026-02-26_09-16-09.jpg", alt: "Ghana School of Law - Academic Success" },
-    { src: "/education/ghana-school-of-law/photo_2026-02-26_09-16-11.jpg", alt: "Ghana School of Law - Professional Milestone" },
-    { src: "/education/ghana-school-of-law/photo_2026-02-26_09-16-12.jpg", alt: "Ghana School of Law - Call to the Bar" }
+    { src: "/education/ghana-school-of-law/photo_1_2026-02-26_09-13-27.jpg", alt: "Ghana School of Law: Graduation Moment" },
+    { src: "/education/ghana-school-of-law/photo_2026-02-26_09-16-09.jpg", alt: "Ghana School of Law: Academic Success" },
+    { src: "/education/ghana-school-of-law/photo_2026-02-26_09-16-11.jpg", alt: "Ghana School of Law: Professional Milestone" },
+    { src: "/education/ghana-school-of-law/photo_2026-02-26_09-16-12.jpg", alt: "Ghana School of Law: Call to the Bar" }
 ];
 
 const floridaImages = [
-    { src: "/education/uni-of-florida/photo_10_2026-02-26_09-13-27.jpg", alt: "University of Florida - Academic Journey" },
-    { src: "/education/uni-of-florida/photo_2026-02-26_09-15-03.jpg", alt: "University of Florida - Graduation Day" },
-    { src: "/education/uni-of-florida/photo_2026-02-26_09-15-19.jpg", alt: "University of Florida - Professional Growth" },
-    { src: "/education/uni-of-florida/photo_2_2026-02-26_09-13-27.jpg", alt: "University of Florida - Master of Science" },
-    { src: "/education/uni-of-florida/photo_3_2026-02-26_09-13-27.jpg", alt: "University of Florida - Campus Life" },
-    { src: "/education/uni-of-florida/photo_5_2026-02-26_09-13-27.jpg", alt: "University of Florida - Study Abroad" },
-    { src: "/education/uni-of-florida/photo_7_2026-02-26_09-13-27.jpg", alt: "University of Florida - International Education" },
-    { src: "/education/uni-of-florida/photo_8_2026-02-26_09-13-27.jpg", alt: "University of Florida - Social Impact" },
-    { src: "/education/uni-of-florida/photo_9_2026-02-26_09-13-27.jpg", alt: "University of Florida - Leadership" }
+    { src: "/education/uni-of-florida/photo_10_2026-02-26_09-13-27.jpg", alt: "University of Florida: Academic Journey" },
+    { src: "/education/uni-of-florida/photo_2026-02-26_09-15-03.jpg", alt: "University of Florida: Graduation Day" },
+    { src: "/education/uni-of-florida/photo_2026-02-26_09-15-19.jpg", alt: "University of Florida: Professional Growth" },
+    { src: "/education/uni-of-florida/photo_2_2026-02-26_09-13-27.jpg", alt: "University of Florida: Master of Science" },
+    { src: "/education/uni-of-florida/photo_3_2026-02-26_09-13-27.jpg", alt: "University of Florida: Campus Life" },
+    { src: "/education/uni-of-florida/photo_5_2026-02-26_09-13-27.jpg", alt: "University of Florida: Study Abroad" },
+    { src: "/education/uni-of-florida/photo_7_2026-02-26_09-13-27.jpg", alt: "University of Florida: International Education" },
+    { src: "/education/uni-of-florida/photo_8_2026-02-26_09-13-27.jpg", alt: "University of Florida: Social Impact" },
+    { src: "/education/uni-of-florida/photo_9_2026-02-26_09-13-27.jpg", alt: "University of Florida: Leadership" }
 ];
 
 const allImages = [...ghanaLawImages, ...floridaImages];
@@ -112,7 +112,7 @@ export default function EducationPage() {
                         <div className="h-1 w-20 bg-emerald-600/30"></div>
                     </div>
                     <p className="text-slate-600 italic">
-                        Academic journey and graduation at the University of Florida.
+                        Studies and graduation at the University of Florida.
                     </p>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                         {floridaImages.map((img, idx) => (

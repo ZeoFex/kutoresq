@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 
 const title = "Wonder Victor Kutor, Esq. | Lawyer, Author & Public Servant (Ghana)";
 const description =
-  "Who is Wonder Kutor? Official site of Wonder Victor Kutor, Esq. — Ghanaian barrister and solicitor (Ghana School of Law), author of The Immigration Formulae, and public servant. Biography, milestones, photos, and publications.";
+  "Official site of Wonder Victor Kutor, Esq., Ghanaian barrister and solicitor (Ghana School of Law), author of The Immigration Formulae, and public servant. Biography, career, photos and publications.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         alt:
-          "Wonder Victor Kutor, Esq. — Ghanaian barrister in legal wig and gown (Ghana School of Law).",
+          "Wonder Victor Kutor, Esq., Ghanaian barrister in legal wig and gown (Ghana School of Law).",
         type: "image/jpeg",
       },
       {
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 1200,
         alt:
-          "Wonder Victor Kutor, Esq. — portrait for social previews and square link thumbnails.",
+          "Wonder Victor Kutor, Esq.",
         type: "image/jpeg",
       },
     ],

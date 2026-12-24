@@ -6,7 +6,7 @@ import Image from "next/image";
 import { Lightbox } from "@/app/components/ui/Lightbox";
 
 const gfaImages = [
-    { src: "/gfa/photo_1_2026-03-02_11-20-25.jpg", alt: "GFA Appointment - Black Starlets Management Committee" },
+    { src: "/gfa/photo_1_2026-03-02_11-20-25.jpg", alt: "GFA Appointment: Black Starlets Management Committee" },
     { src: "/gfa/photo_2_2026-03-02_11-20-25.jpg", alt: "GFA Committee Meeting" },
     { src: "/gfa/photo_3_2026-03-02_11-20-25.jpg", alt: "Black Starlets (U-17) Management Committee Team" },
     { src: "/gfa/photo_4_2026-03-02_11-20-25.jpg", alt: "GFA Institutional Presentation" },
@@ -67,7 +67,7 @@ export default function GFAPage() {
                             Management Committee Highlights
                         </h2>
                         <p className="text-slate-600 text-lg max-w-2xl">
-                            Moments from committee engagements and strategic sessions at the GFA.
+                            Photos from committee meetings at the GFA.
                         </p>
                     </div>
                     <div className="flex items-center gap-2 text-emerald-700 font-semibold bg-emerald-50 px-6 py-3 rounded-2xl border border-emerald-100">

@@ -46,7 +46,7 @@ export default function PhotosPage() {
                         </h1>
                         <div className="h-1.5 w-24 bg-red-600 mb-6 mx-auto md:mx-0 rounded-full"></div>
                         <p className="text-emerald-100/90 text-base md:text-lg max-w-2xl leading-relaxed font-light">
-                            A collection of moments reflecting the various activities, engagements, and milestones in the journey so far.
+                            Photos from Mr. Kutor&apos;s work, public events and studies.
                         </p>
                     </div>
                 </div>

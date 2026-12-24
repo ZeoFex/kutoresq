@@ -10,22 +10,22 @@ export default function ConferencesPage() {
     const [selectedImageIndex, setSelectedImageIndex] = useState(0);
 
     const amsImages = [
-        { src: "/conferences/ams/photo_1_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Presentation Session" },
-        { src: "/conferences/ams/photo_2_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Professional Networking" },
-        { src: "/conferences/ams/photo_3_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Keynote Address" },
-        { src: "/conferences/ams/photo_4_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Academic Discussion" },
-        { src: "/conferences/ams/photo_5_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Group Photo" },
-        { src: "/conferences/ams/photo_6_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Delegate Interaction" },
-        { src: "/conferences/ams/photo_7_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Event Highlight" },
-        { src: "/conferences/ams/photo_8_2026-03-02_13-25-54.jpg", alt: "AMS Conference - Institutional Exchange" }
+        { src: "/conferences/ams/photo_1_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Presentation Session" },
+        { src: "/conferences/ams/photo_2_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Professional Networking" },
+        { src: "/conferences/ams/photo_3_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Keynote Address" },
+        { src: "/conferences/ams/photo_4_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Academic Discussion" },
+        { src: "/conferences/ams/photo_5_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Group Photo" },
+        { src: "/conferences/ams/photo_6_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Delegate Interaction" },
+        { src: "/conferences/ams/photo_7_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Event Highlight" },
+        { src: "/conferences/ams/photo_8_2026-03-02_13-25-54.jpg", alt: "AMS Conference: Institutional Exchange" }
     ];
 
     const otcImages = [
-        { src: "/conferences/otc/photo_1_2026-03-02_13-39-41.jpg", alt: "OTC Conference - Energy Innovation Session" },
-        { src: "/conferences/otc/photo_2_2026-03-02_13-39-41.jpg", alt: "OTC Conference - Networking Event" },
-        { src: "/conferences/otc/photo_3_2026-03-02_13-39-41.jpg", alt: "OTC Conference - Institutional Representation" },
-        { src: "/conferences/otc/photo_4_2026-03-02_13-39-41.jpg", alt: "OTC Conference - Technical Discussion" },
-        { src: "/conferences/otc/photo_5_2026-03-02_13-39-41.jpg", alt: "OTC Conference - Event Highlight" }
+        { src: "/conferences/otc/photo_1_2026-03-02_13-39-41.jpg", alt: "OTC Conference: Energy Innovation Session" },
+        { src: "/conferences/otc/photo_2_2026-03-02_13-39-41.jpg", alt: "OTC Conference: Networking Event" },
+        { src: "/conferences/otc/photo_3_2026-03-02_13-39-41.jpg", alt: "OTC Conference: Institutional Representation" },
+        { src: "/conferences/otc/photo_4_2026-03-02_13-39-41.jpg", alt: "OTC Conference: Technical Discussion" },
+        { src: "/conferences/otc/photo_5_2026-03-02_13-39-41.jpg", alt: "OTC Conference: Event Highlight" }
     ];
 
     const yeaTrainingImages = [
@@ -60,7 +60,7 @@ export default function ConferencesPage() {
                         </h1>
                         <div className="h-1.5 w-24 bg-red-600 mb-6 mx-auto md:mx-0"></div>
                         <p className="text-emerald-100 text-lg md:text-xl max-w-2xl leading-relaxed">
-                            Global participation in international conferences and professional training programs.
+                            International conferences and professional training Mr. Kutor has attended.
                         </p>
                     </div>
                 </div>
@@ -70,7 +70,7 @@ export default function ConferencesPage() {
             <section className="px-6 sm:px-12 max-w-5xl mx-auto">
                 <div className="max-w-3xl prose prose-lg prose-emerald text-slate-600">
                     <p className="leading-relaxed mb-6 italic border-l-4 border-emerald-600/20 pl-6 py-2 bg-slate-50 rounded-r-lg">
-                        Mr. Kutor has participated in several major international conferences/training including the Academy of Marketing Science (AMS) Annual Conference in Canada, the Offshore Technology Conference (OTC) in the United States (US) and the Board training program in governance and financial oversight responsibilities in London, United Kingdom (UK).
+                        Mr. Kutor has taken part in international conferences and training, including the Academy of Marketing Science (AMS) Annual Conference in Canada, the Offshore Technology Conference (OTC) in the United States (US), and the Board training program in governance and financial oversight responsibilities in London, United Kingdom (UK).
                     </p>
                 </div>
             </section>
@@ -92,7 +92,7 @@ export default function ConferencesPage() {
                             </div>
                             <div className="h-1.5 w-24 bg-emerald-600"></div>
                             <p className="text-slate-600 leading-relaxed text-lg max-w-2xl">
-                                Participated in the Annual Conference of the Academy of Marketing Science, engaging with global leaders in marketing academia and practice.
+                                Attended the Annual Conference of the Academy of Marketing Science, with marketing academics and practitioners from around the world.
                             </p>
                         </div>
                         <div className="flex items-center gap-2 text-emerald-700 font-medium bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100 h-fit">
@@ -140,7 +140,7 @@ export default function ConferencesPage() {
                             </div>
                             <div className="h-1.5 w-24 bg-emerald-600"></div>
                             <p className="text-slate-600 leading-relaxed text-lg max-w-2xl">
-                                Attended the world&apos;s foremost event for offshore resource development, focusing on the latest in energy technology and global policy.
+                                Attended the Offshore Technology Conference, a major event on offshore resources, energy technology and policy.
                             </p>
                         </div>
                         <div className="flex items-center gap-2 text-emerald-700 font-medium bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100 h-fit">
@@ -188,7 +188,7 @@ export default function ConferencesPage() {
                                 </span>
                             </div>
                             <p className="text-slate-600 leading-relaxed text-lg">
-                                Completed advanced board training program focused on corporate governance and financial oversight responsibilities.
+                                Completed an advanced board training program on corporate governance and financial oversight.
                             </p>
                         </div>
                     </div>
